@@ -1,0 +1,122 @@
+[
+ {
+  "category": "components",
+  "media_type": "image",
+  "url": "/images/concept/gallery-01.svg",
+  "thumbnail_url": null,
+  "caption_ar": "المكونات — صورة تجريبية 1",
+  "caption_en": "Components — demo image 1",
+  "is_concept_image": true,
+  "sort_order": 1
+ },
+ {
+  "category": "components",
+  "media_type": "image",
+  "url": "/images/concept/gallery-02.svg",
+  "thumbnail_url": null,
+  "caption_ar": "المكونات — صورة تجريبية 2",
+  "caption_en": "Components — demo image 2",
+  "is_concept_image": true,
+  "sort_order": 2
+ },
+ {
+  "category": "components",
+  "media_type": "image",
+  "url": "/images/concept/gallery-03.svg",
+  "thumbnail_url": null,
+  "caption_ar": "المكونات — صورة تجريبية 3",
+  "caption_en": "Components — demo image 3",
+  "is_concept_image": true,
+  "sort_order": 3
+ },
+ {
+  "category": "development",
+  "media_type": "image",
+  "url": "/images/concept/gallery-04.svg",
+  "thumbnail_url": null,
+  "caption_ar": "التطوير والتجميع — صورة تجريبية 1",
+  "caption_en": "Development & Assembly — demo image 1",
+  "is_concept_image": true,
+  "sort_order": 4
+ },
+ {
+  "category": "development",
+  "media_type": "image",
+  "url": "/images/concept/gallery-05.svg",
+  "thumbnail_url": null,
+  "caption_ar": "التطوير والتجميع — صورة تجريبية 2",
+  "caption_en": "Development & Assembly — demo image 2",
+  "is_concept_image": true,
+  "sort_order": 5
+ },
+ {
+  "category": "development",
+  "media_type": "image",
+  "url": "/images/concept/gallery-06.svg",
+  "thumbnail_url": null,
+  "caption_ar": "التطوير والتجميع — صورة تجريبية 3",
+  "caption_en": "Development & Assembly — demo image 3",
+  "is_concept_image": true,
+  "sort_order": 6
+ },
+ {
+  "category": "team",
+  "media_type": "image",
+  "url": "/images/concept/gallery-07.svg",
+  "thumbnail_url": null,
+  "caption_ar": "الفريق وكواليس العمل — صورة تجريبية 1",
+  "caption_en": "Team & Behind the Scenes — demo image 1",
+  "is_concept_image": true,
+  "sort_order": 7
+ },
+ {
+  "category": "team",
+  "media_type": "image",
+  "url": "/images/concept/gallery-08.svg",
+  "thumbnail_url": null,
+  "caption_ar": "الفريق وكواليس العمل — صورة تجريبية 2",
+  "caption_en": "Team & Behind the Scenes — demo image 2",
+  "is_concept_image": true,
+  "sort_order": 8
+ },
+ {
+  "category": "team",
+  "media_type": "image",
+  "url": "/images/concept/gallery-09.svg",
+  "thumbnail_url": null,
+  "caption_ar": "الفريق وكواليس العمل — صورة تجريبية 3",
+  "caption_en": "Team & Behind the Scenes — demo image 3",
+  "is_concept_image": true,
+  "sort_order": 9
+ },
+ {
+  "category": "testing",
+  "media_type": "image",
+  "url": "/images/concept/gallery-10.svg",
+  "thumbnail_url": null,
+  "caption_ar": "الاختبارات والتجارب — صورة تجريبية 1",
+  "caption_en": "Testing & Experiments — demo image 1",
+  "is_concept_image": true,
+  "sort_order": 10
+ },
+ {
+  "category": "testing",
+  "media_type": "image",
+  "url": "/images/concept/gallery-11.svg",
+  "thumbnail_url": null,
+  "caption_ar": "الاختبارات والتجارب — صورة تجريبية 2",
+  "caption_en": "Testing & Experiments — demo image 2",
+  "is_concept_image": true,
+  "sort_order": 11
+ },
+ {
+  "category": "testing",
+  "media_type": "image",
+  "url": "/images/concept/gallery-12.svg",
+  "thumbnail_url": null,
+  "caption_ar": "الاختبارات والتجارب — صورة تجريبية 3",
+  "caption_en": "Testing & Experiments — demo image 3",
+  "is_concept_image": true,
+  "sort_order": 12
+ }
+]

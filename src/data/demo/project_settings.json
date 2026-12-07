@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "project_name": "WEEDZERO",
+    "project_name_accent_from": 4,
+    "tagline_ar": "روبوت زراعي ذكي لاكتشاف الحشائش ومعالجتها بالليزر",
+    "tagline_en": "AI-Powered Laser Weeding Robot",
+    "description_ar": "مشروع تخرج هندسي لتطوير روبوت زراعي يكتشف الحشائش بين المحاصيل ويعالجها بالليزر، بهدف تقليل الاعتماد على المبيدات الكيميائية والعزيق التقليدي.",
+    "description_en": "An engineering graduation project developing an agricultural robot that detects weeds between crops and treats them with a laser, aiming to reduce reliance on chemical pesticides and manual hoeing.",
+    "university_ar": "اسم الجامعة (يُستكمل)",
+    "university_en": "University name (to be completed)",
+    "college_ar": "اسم الكلية (يُستكمل)",
+    "college_en": "College name (to be completed)",
+    "department_ar": "اسم القسم (يُستكمل)",
+    "department_en": "Department name (to be completed)",
+    "hero_image_url": null,
+    "hero_video_url": null,
+    "is_demo_data": true
+  }
+]

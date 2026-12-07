@@ -1,0 +1,32 @@
+[
+ {
+  "title_ar": "وصف المشروع (نموذج)",
+  "title_en": "Project Description (sample)",
+  "description_ar": "ملف PDF تجريبي لاختبار المعاينة والتحميل.",
+  "description_en": "Sample PDF to test preview and download.",
+  "file_type": "pdf",
+  "file_url": "/documents/demo-document.pdf",
+  "allow_download": true,
+  "sort_order": 1
+ },
+ {
+  "title_ar": "رسم هندسي (نموذج)",
+  "title_en": "Engineering Drawing (sample)",
+  "description_ar": "صورة تجريبية لاختبار معاينة الصور.",
+  "description_en": "Sample image to test image preview.",
+  "file_type": "image",
+  "file_url": "/images/concept/component-galvo-scanner.svg",
+  "allow_download": false,
+  "sort_order": 2
+ },
+ {
+  "title_ar": "عرض تقديمي (نموذج)",
+  "title_en": "Presentation (sample)",
+  "description_ar": "ملف PDF تجريبي بدون خيار التحميل.",
+  "description_en": "Sample PDF without a download option.",
+  "file_type": "pdf",
+  "file_url": "/documents/demo-document.pdf",
+  "allow_download": false,
+  "sort_order": 3
+ }
+]

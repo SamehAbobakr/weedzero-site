@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1b2738" stroke-width="1"/></pattern></defs>
+<rect width="800" height="600" fill="#0e1520"/><rect width="800" height="600" fill="url(#g)"/>
+<path d="M116 440L316 200L516 360L644 160" fill="none" stroke="#3a4c66" stroke-width="3"/><circle cx="316" cy="200" r="12" fill="#3d93ff"/><text x="400" y="320" text-anchor="middle" font-family="system-ui,sans-serif" font-size="26" fill="#9fb0c3">Placeholder 08</text>
+<text x="24" y="580" font-family="system-ui,sans-serif" font-size="14" fill="#f3dd8a">DEMO PLACEHOLDER — REPLACE WITH REAL PHOTO</text></svg>

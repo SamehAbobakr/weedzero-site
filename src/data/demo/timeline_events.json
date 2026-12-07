@@ -1,0 +1,56 @@
+[
+ {
+  "title_ar": "اختيار الفكرة",
+  "title_en": "Choosing the Idea",
+  "description_ar": "وصف تجريبي للمرحلة — يُستبدل بالتفاصيل الحقيقية والتاريخ عند توفره.",
+  "description_en": "Demo description of this stage — replace with real details and a date when available.",
+  "event_date": null,
+  "image_url": null,
+  "sort_order": 1
+ },
+ {
+  "title_ar": "التخطيط والتصميم",
+  "title_en": "Planning and Design",
+  "description_ar": "وصف تجريبي للمرحلة — يُستبدل بالتفاصيل الحقيقية والتاريخ عند توفره.",
+  "description_en": "Demo description of this stage — replace with real details and a date when available.",
+  "event_date": null,
+  "image_url": null,
+  "sort_order": 2
+ },
+ {
+  "title_ar": "توفير المكونات",
+  "title_en": "Sourcing Components",
+  "description_ar": "وصف تجريبي للمرحلة — يُستبدل بالتفاصيل الحقيقية والتاريخ عند توفره.",
+  "description_en": "Demo description of this stage — replace with real details and a date when available.",
+  "event_date": null,
+  "image_url": null,
+  "sort_order": 3
+ },
+ {
+  "title_ar": "التجميع",
+  "title_en": "Assembly",
+  "description_ar": "وصف تجريبي للمرحلة — يُستبدل بالتفاصيل الحقيقية والتاريخ عند توفره.",
+  "description_en": "Demo description of this stage — replace with real details and a date when available.",
+  "event_date": null,
+  "image_url": null,
+  "sort_order": 4
+ },
+ {
+  "title_ar": "البرمجة والتكامل",
+  "title_en": "Programming and Integration",
+  "description_ar": "وصف تجريبي للمرحلة — يُستبدل بالتفاصيل الحقيقية والتاريخ عند توفره.",
+  "description_en": "Demo description of this stage — replace with real details and a date when available.",
+  "event_date": null,
+  "image_url": null,
+  "sort_order": 5
+ },
+ {
+  "title_ar": "الاختبارات",
+  "title_en": "Testing",
+  "description_ar": "وصف تجريبي للمرحلة — يُستبدل بالتفاصيل الحقيقية والتاريخ عند توفره.",
+  "description_en": "Demo description of this stage — replace with real details and a date when available.",
+  "event_date": null,
+  "image_url": null,
+  "sort_order": 6
+ }
+]

@@ -1,0 +1,40 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--nav-h) + 12px); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-en);
+  font-size: var(--fs-base);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+html[lang='ar'] body { font-family: var(--font-ar); line-height: 1.85; }
+img, video, svg, iframe { max-width: 100%; display: block; }
+h1, h2, h3 { line-height: 1.25; margin: 0 0 var(--sp-3); font-weight: 700; letter-spacing: -0.01em; }
+html[lang='ar'] h1, html[lang='ar'] h2, html[lang='ar'] h3 { letter-spacing: 0; line-height: 1.45; }
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+p { margin: 0 0 var(--sp-4); }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+button { font: inherit; color: inherit; }
+dl, dd { margin: 0; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 3px; }
+main:focus { outline: none; }
+.muted { color: var(--muted); }
+.container { width: min(100% - 2rem, var(--container)); margin-inline: auto; }
+.container--narrow { width: min(100% - 2rem, var(--container-narrow)); }
+.skip { position: absolute; inset-inline-start: 1rem; top: -4rem; background: var(--blue); color: var(--on-accent); padding: 0.5rem 1rem; z-index: 100; border-radius: var(--radius); }
+.skip:focus { top: 0.75rem; text-decoration: none; }
+.stack { display: grid; gap: var(--sp-5); }
+
+/* Gentle scroll reveal (disabled under reduced motion) */
+.reveal { opacity: 0; transform: translateY(10px); transition: opacity 0.5s var(--ease), transform 0.5s var(--ease); }
+.reveal.is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .reveal { opacity: 1; transform: none; }
+}

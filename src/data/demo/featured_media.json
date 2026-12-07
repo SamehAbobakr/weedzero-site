@@ -1,0 +1,13 @@
+[
+ {
+  "title_ar": "وسائط مميزة (تجريبية)",
+  "title_en": "Featured media (demo)",
+  "description_ar": "رسم تصوري يمثل المبدأ العام، وليس صورة الروبوت الحقيقي.",
+  "description_en": "A concept drawing of the general principle, not a photo of the real robot.",
+  "media_type": "image",
+  "media_url": "/images/concept/hero.svg",
+  "poster_url": null,
+  "is_concept_image": true,
+  "sort_order": 1
+ }
+]

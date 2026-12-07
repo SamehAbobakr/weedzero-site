@@ -1,0 +1,191 @@
+[
+ {
+  "name_ar": "كاميرا الغالق العالمي",
+  "name_en": "Global Shutter Camera",
+  "model": null,
+  "description_ar": "تلتقط صورًا واضحة للنباتات المتحركة دون تشوه الحركة الناتج عن الغالق المتدحرج.",
+  "description_en": "Captures clear images of moving plants without the motion skew of a rolling shutter.",
+  "specs": [
+   {
+    "label_ar": "نوع الغالق",
+    "label_en": "Shutter type",
+    "value": "Global shutter"
+   },
+   {
+    "label_ar": "الموديل",
+    "label_en": "Model",
+    "value": "— (يُستكمل / to be completed)"
+   }
+  ],
+  "images": [
+   "/images/concept/component-global-shutter-camera.svg"
+  ],
+  "is_concept_image": true,
+  "audio_url": "/audio/demo-tone.wav",
+  "extra_ar": "محتوى تجريبي — يستبدله الفريق بمعلومات المكون الحقيقي.",
+  "extra_en": "Demo content — the team replaces this with the real component information.",
+  "sort_order": 1
+ },
+ {
+  "name_ar": "حاسوب الذكاء الاصطناعي الطرفي",
+  "name_en": "Edge AI Computer",
+  "model": null,
+  "description_ar": "ينفذ نموذج الاكتشاف على الروبوت نفسه دون الاعتماد على الإنترنت.",
+  "description_en": "Runs the detection model on the robot itself, without relying on the internet.",
+  "specs": [
+   {
+    "label_ar": "الدور",
+    "label_en": "Role",
+    "value": "Edge inference"
+   },
+   {
+    "label_ar": "الموديل",
+    "label_en": "Model",
+    "value": "— (يُستكمل / to be completed)"
+   }
+  ],
+  "images": [
+   "/images/concept/component-edge-ai-computer.svg"
+  ],
+  "is_concept_image": true,
+  "audio_url": null,
+  "extra_ar": "محتوى تجريبي — يستبدله الفريق بمعلومات المكون الحقيقي.",
+  "extra_en": "Demo content — the team replaces this with the real component information.",
+  "sort_order": 2
+ },
+ {
+  "name_ar": "ماسح Galvo ثنائي المحور",
+  "name_en": "2D Galvo Scanner",
+  "model": null,
+  "description_ar": "مرآتان متحركتان بسرعة توجّهان الشعاع إلى النقطة المستهدفة.",
+  "description_en": "Two fast-moving mirrors steer the beam to the target point.",
+  "specs": [
+   {
+    "label_ar": "المحاور",
+    "label_en": "Axes",
+    "value": "2 (X / Y)"
+   },
+   {
+    "label_ar": "الموديل",
+    "label_en": "Model",
+    "value": "— (يُستكمل / to be completed)"
+   }
+  ],
+  "images": [
+   "/images/concept/component-galvo-scanner.svg"
+  ],
+  "is_concept_image": true,
+  "audio_url": null,
+  "extra_ar": "محتوى تجريبي — يستبدله الفريق بمعلومات المكون الحقيقي.",
+  "extra_en": "Demo content — the team replaces this with the real component information.",
+  "sort_order": 3
+ },
+ {
+  "name_ar": "ليزر ديود أزرق 450 نانومتر",
+  "name_en": "Blue Diode Laser — 450 nm",
+  "model": null,
+  "description_ar": "مصدر الطاقة الذي يعالج النقطة النامية للحشيشة المستهدفة.",
+  "description_en": "The energy source that treats the growing point of the targeted weed.",
+  "specs": [
+   {
+    "label_ar": "الطول الموجي",
+    "label_en": "Wavelength",
+    "value": "450 nm"
+   },
+   {
+    "label_ar": "الموديل",
+    "label_en": "Model",
+    "value": "— (يُستكمل / to be completed)"
+   }
+  ],
+  "images": [
+   "/images/concept/component-blue-laser.svg"
+  ],
+  "is_concept_image": true,
+  "audio_url": null,
+  "extra_ar": "محتوى تجريبي — يستبدله الفريق بمعلومات المكون الحقيقي.",
+  "extra_en": "Demo content — the team replaces this with the real component information.",
+  "sort_order": 4
+ },
+ {
+  "name_ar": "غلاف الأمان والقفل البيني",
+  "name_en": "Laser Safety Enclosure and Interlocks",
+  "model": null,
+  "description_ar": "يحصر الشعاع داخل حيز مغلق ويقطع التشغيل عند فتح الغلاف.",
+  "description_en": "Contains the beam inside a closed volume and cuts operation when the enclosure is opened.",
+  "specs": [
+   {
+    "label_ar": "الوظيفة",
+    "label_en": "Function",
+    "value": "Interlock"
+   },
+   {
+    "label_ar": "الموديل",
+    "label_en": "Model",
+    "value": "— (يُستكمل / to be completed)"
+   }
+  ],
+  "images": [
+   "/images/concept/component-safety-enclosure.svg"
+  ],
+  "is_concept_image": true,
+  "audio_url": null,
+  "extra_ar": "محتوى تجريبي — يستبدله الفريق بمعلومات المكون الحقيقي.",
+  "extra_en": "Demo content — the team replaces this with the real component information.",
+  "sort_order": 5
+ },
+ {
+  "name_ar": "نظام الطاقة بالبطارية",
+  "name_en": "Battery Power System",
+  "model": null,
+  "description_ar": "يغذي الحاسوب والكاميرا والماسح والليزر أثناء العمل في الحقل.",
+  "description_en": "Powers the computer, camera, scanner and laser during field operation.",
+  "specs": [
+   {
+    "label_ar": "المصدر",
+    "label_en": "Source",
+    "value": "Battery"
+   },
+   {
+    "label_ar": "الموديل",
+    "label_en": "Model",
+    "value": "— (يُستكمل / to be completed)"
+   }
+  ],
+  "images": [
+   "/images/concept/component-battery-system.svg"
+  ],
+  "is_concept_image": true,
+  "audio_url": null,
+  "extra_ar": "محتوى تجريبي — يستبدله الفريق بمعلومات المكون الحقيقي.",
+  "extra_en": "Demo content — the team replaces this with the real component information.",
+  "sort_order": 6
+ },
+ {
+  "name_ar": "إدارة الحرارة",
+  "name_en": "Thermal Management",
+  "model": null,
+  "description_ar": "يحافظ على حرارة الليزر والإلكترونيات ضمن الحدود الآمنة للتشغيل.",
+  "description_en": "Keeps the laser and electronics within safe operating temperatures.",
+  "specs": [
+   {
+    "label_ar": "الهدف",
+    "label_en": "Goal",
+    "value": "Heat dissipation"
+   },
+   {
+    "label_ar": "الموديل",
+    "label_en": "Model",
+    "value": "— (يُستكمل / to be completed)"
+   }
+  ],
+  "images": [
+   "/images/concept/component-thermal-management.svg"
+  ],
+  "is_concept_image": true,
+  "audio_url": null,
+  "extra_ar": "محتوى تجريبي — يستبدله الفريق بمعلومات المكون الحقيقي.",
+  "extra_en": "Demo content — the team replaces this with the real component information.",
+  "sort_order": 7
+ }
+]

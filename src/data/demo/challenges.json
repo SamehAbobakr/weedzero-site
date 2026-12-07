@@ -1,0 +1,72 @@
+[
+ {
+  "title_ar": "محاذاة إحداثيات الكاميرا مع الماسح",
+  "title_en": "Aligning Camera Coordinates with the Scanner",
+  "problem_ar": "تحتاج نقطة في الصورة إلى ترجمة دقيقة إلى موضع فعلي يوجه إليه الماسح.",
+  "problem_en": "A point in the image must be translated precisely into a real position for the scanner.",
+  "cause_ar": "اختلاف زاوية وموضع الكاميرا عن الماسح.",
+  "cause_en": "The camera and scanner differ in angle and position.",
+  "solution_ar": "معايرة هندسية باستخدام Homography.",
+  "solution_en": "Geometric calibration using homography.",
+  "status": "proposed",
+  "image_url": null,
+  "video_url": null,
+  "sort_order": 1
+ },
+ {
+  "title_ar": "حركة الروبوت أثناء الاستهداف",
+  "title_en": "Robot Motion While Targeting",
+  "problem_ar": "الروبوت يتحرك بينما يُوجَّه الشعاع، فيتغير موضع الهدف.",
+  "problem_en": "The robot keeps moving while the beam is aimed, so the target position shifts.",
+  "cause_ar": null,
+  "cause_en": null,
+  "solution_ar": "تعويض الحركة (Motion Compensation) في النظام.",
+  "solution_en": "Motion compensation in the system.",
+  "status": "in_progress",
+  "image_url": null,
+  "video_url": null,
+  "sort_order": 2
+ },
+ {
+  "title_ar": "السلامة من الليزر",
+  "title_en": "Laser Safety",
+  "problem_ar": "شعاع الليزر الأزرق خطر على العين والجلد إن خرج عن السيطرة.",
+  "problem_en": "A blue laser beam is hazardous to eyes and skin if it escapes control.",
+  "cause_ar": null,
+  "cause_en": null,
+  "solution_ar": "غلاف أمان وقفل بيني يقطع التشغيل عند فتحه.",
+  "solution_en": "A safety enclosure with interlocks that cut operation when opened.",
+  "status": "proposed",
+  "image_url": null,
+  "video_url": null,
+  "sort_order": 3
+ },
+ {
+  "title_ar": "تمييز الحشائش عن المحصول",
+  "title_en": "Telling Weeds from Crop",
+  "problem_ar": "التشابه بين بعض الحشائش والمحصول في الشكل واللون.",
+  "problem_en": "Some weeds look similar to the crop in shape and colour.",
+  "cause_ar": null,
+  "cause_en": null,
+  "solution_ar": "تدريب نموذج YOLO على صور حقلية.",
+  "solution_en": "Training a YOLO model on field images.",
+  "status": "in_progress",
+  "image_url": null,
+  "video_url": null,
+  "sort_order": 4
+ },
+ {
+  "title_ar": "الحرارة والطاقة",
+  "title_en": "Heat and Power",
+  "problem_ar": "الليزر والإلكترونيات يولدان حرارة ويحتاجان طاقة مستقرة.",
+  "problem_en": "The laser and electronics generate heat and need stable power.",
+  "cause_ar": null,
+  "cause_en": null,
+  "solution_ar": "نظام بطارية وإدارة حرارية.",
+  "solution_en": "A battery system with thermal management.",
+  "status": "proposed",
+  "image_url": null,
+  "video_url": null,
+  "sort_order": 5
+ }
+]

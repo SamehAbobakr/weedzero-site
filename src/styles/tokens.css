@@ -1,0 +1,42 @@
+:root {
+  /* Colors: charcoal / navy base, Electric Blue primary, Industrial Green secondary */
+  --bg: #0b0f14;
+  --bg-alt: #0e1520;
+  --surface: #131b26;
+  --surface-2: #1a2535;
+  --line: #263346;
+  --line-strong: #3a4c66;
+  --text: #e8edf4;
+  --muted: #9fb0c3;
+  --blue: #3d93ff;
+  --blue-strong: #1f6fe0;
+  --green: #7cc04f;
+  --danger: #ff8a7a;
+  --on-accent: #04101f;
+
+  /* Typography */
+  --font-en: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-ar: 'Cairo Variable', 'Inter Variable', system-ui, 'Segoe UI', Tahoma, sans-serif;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-h3: 1.25rem;
+  --fs-h2: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --fs-h1: clamp(2rem, 1.5rem + 2.2vw, 3rem);
+
+  /* Spacing + shape */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4.5rem;
+  --radius: 6px;
+  --radius-lg: 10px;
+  --container: 1160px;
+  --container-narrow: 820px;
+  --nav-h: 64px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

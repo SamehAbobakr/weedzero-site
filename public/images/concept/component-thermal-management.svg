@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1b2738" stroke-width="1"/></pattern></defs>
+<rect width="800" height="600" fill="#0e1520"/><rect width="800" height="600" fill="url(#g)"/>
+<rect x="270" y="250" width="260" height="130" rx="8" fill="#131b26" stroke="#3a4c66" stroke-width="3"/><path d="M290 250V200" stroke="#3a4c66" stroke-width="6"/><path d="M320 250V200" stroke="#3a4c66" stroke-width="6"/><path d="M350 250V200" stroke="#3a4c66" stroke-width="6"/><path d="M380 250V200" stroke="#3a4c66" stroke-width="6"/><path d="M410 250V200" stroke="#3a4c66" stroke-width="6"/><path d="M440 250V200" stroke="#3a4c66" stroke-width="6"/><path d="M470 250V200" stroke="#3a4c66" stroke-width="6"/><path d="M500 250V200" stroke="#3a4c66" stroke-width="6"/><path d="M330 150q20-20 0-40M400 150q20-20 0-40M470 150q20-20 0-40" fill="none" stroke="#3d93ff" stroke-width="3"/>
+<text x="24" y="580" font-family="system-ui,sans-serif" font-size="14" fill="#f3dd8a">CONCEPT ILLUSTRATION</text></svg>

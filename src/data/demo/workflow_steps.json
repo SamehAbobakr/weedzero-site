@@ -1,0 +1,46 @@
+[
+ {
+  "step_number": 1,
+  "title_ar": "الاكتشاف",
+  "title_en": "Detection",
+  "description_ar": "الكاميرا ذات الغالق العالمي (Global Shutter) تلتقط صور النباتات أثناء حركة الروبوت.",
+  "description_en": "A global-shutter camera captures images of the plants while the robot moves.",
+  "image_url": "/images/concept/step-1.svg",
+  "is_concept_image": true,
+  "audio_url": "/audio/demo-tone.wav",
+  "sort_order": 1
+ },
+ {
+  "step_number": 2,
+  "title_ar": "التصنيف بالذكاء الاصطناعي",
+  "title_en": "AI Classification",
+  "description_ar": "نموذج ذكاء اصطناعي (مثل YOLO) يميز الحشائش عن المحصول داخل الصورة.",
+  "description_en": "An AI model (such as YOLO) tells weeds apart from the crop in the image.",
+  "image_url": "/images/concept/step-2.svg",
+  "is_concept_image": true,
+  "audio_url": null,
+  "sort_order": 2
+ },
+ {
+  "step_number": 3,
+  "title_ar": "تحديد الهدف",
+  "title_en": "Target Localization",
+  "description_ar": "تحديد موقع الهدف والنقطة النامية (Apical Meristem)، وتحويل إحداثيات الصورة إلى مواقع فعلية باستخدام المعايرة الهندسية (Homography).",
+  "description_en": "The target and its apical meristem are located, and image coordinates are converted to real-world positions using geometric calibration (homography).",
+  "image_url": "/images/concept/step-3.svg",
+  "is_concept_image": true,
+  "audio_url": null,
+  "sort_order": 3
+ },
+ {
+  "step_number": 4,
+  "title_ar": "المعالجة بالليزر",
+  "title_en": "Laser Treatment",
+  "description_ar": "يوجَّه الليزر إلى الهدف عبر ماسح Galvo داخل منظومة أمان مناسبة. هذا الشرح للفكرة، وليس عرضًا حيًا لإطلاق الليزر.",
+  "description_en": "The laser is aimed at the target through a galvo scanner inside a suitable safety enclosure. This explains the concept; it is not a live demonstration of laser firing.",
+  "image_url": "/images/concept/step-4.svg",
+  "is_concept_image": true,
+  "audio_url": null,
+  "sort_order": 4
+ }
+]

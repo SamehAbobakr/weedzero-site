@@ -1,0 +1,23 @@
+[
+ {
+  "question_ar": "ما هو WEEDZERO؟",
+  "question_en": "What is WEEDZERO?",
+  "answer_ar": "اسم مبدئي لمشروع تخرج: روبوت زراعي ذكي يكتشف الحشائش ويعالجها بالليزر.",
+  "answer_en": "A working name for a graduation project: an AI agricultural robot that detects weeds and treats them with a laser.",
+  "sort_order": 1
+ },
+ {
+  "question_ar": "هل النتائج المعروضة حقيقية؟",
+  "question_en": "Are the shown results real?",
+  "answer_ar": "هذه بيانات تجريبية فقط ولا تمثل نتائج اختبارات حقيقية.",
+  "answer_en": "This is demo data only and does not represent real test results.",
+  "sort_order": 2
+ },
+ {
+  "question_ar": "كيف يُحدَّث المحتوى؟",
+  "question_en": "How is content updated?",
+  "answer_ar": "من لوحة Supabase دون إعادة نشر الموقع.",
+  "answer_en": "From the Supabase dashboard, without redeploying the site.",
+  "sort_order": 3
+ }
+]
